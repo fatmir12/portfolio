@@ -138,19 +138,27 @@ window.PORTFOLIO_DATA = {
       },
       isPrivate: true,
       technologies: ["Java", "JavaFX", "MySQL", "GitHub Actions", "Scrum"],
-      cover: "photos/LD-Rental/LD-Rental-klijenti.png",
+      cover: "photos/LD-Rental/LD-Rental-vozila.png",
       screenshots: [
         {
-          src: "photos/LD-Rental/LD-Rental-prijava.png",
+          src: "photos/LD-Rental/LD-Rental-prijava.png?v=2",
           name: { bs: "Prijava u sistem", en: "System Login" },
         },
         {
-          src: "photos/LD-Rental/LD-Rental-klijenti.png",
-          name: { bs: "Evidencija klijenata", en: "Client Management" },
+          src: "photos/LD-Rental/LD-Rental-vozila.png",
+          name: { bs: "Vozni park", en: "Vehicle Fleet" },
         },
         {
-          src: "photos/LD-Rental/LD-Rental-oklijentu.png",
-          name: { bs: "Detalji o klijentu", en: "Client Details" },
+          src: "photos/LD-Rental/LD-Rental-rezervacije.png",
+          name: { bs: "Aktivne rezervacije", en: "Active Reservations" },
+        },
+        {
+          src: "photos/LD-Rental/LD-Rental-nova-rezervacija.png",
+          name: { bs: "Nova rezervacija", en: "New Reservation" },
+        },
+        {
+          src: "photos/LD-Rental/LD-Rental-historija.png",
+          name: { bs: "Historija rezervacija", en: "Reservation History" },
         },
         {
           type: "progress",
