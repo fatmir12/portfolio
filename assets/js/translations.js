@@ -30,7 +30,7 @@ window.PORTFOLIO_TRANSLATIONS = {
         "Full-stack razvoj: Java, Spring Boot & React",
       ],
       projects: "Projekti",
-      downloadCV: "Preuzmi CV",
+      downloadCV: "Pogledaj CV",
       availability: "Otvoren za stručnu praksu",
     },
     about: {
@@ -38,7 +38,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       title: "Softversko inženjerstvo u praksi",
       description: "Student sam softverskog inženjerstva na Politehničkom fakultetu Univerziteta u Zenici, zainteresovan za razvoj modernih softverskih rješenja i izgradnju kompletnih aplikacija.",
       descriptionTwo: "U svom radu fokusiran sam na full-stack razvoj aplikacija koristeći Javu, Spring Boot, React i relacione baze podataka. Posebnu pažnju posvećujem kvalitetu koda, organizaciji razvoja i timskoj saradnji, uz primjenu agilnih metodologija poput Scruma.",
-      cv: "Preuzmi CV",
+      cv: "Pogledaj CV",
       education: "Obrazovanje",
       degree: "Softversko inženjerstvo",
       university: "Politehnički fakultet, Univerzitet u Zenici",
@@ -72,7 +72,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       linkedinLabel: "LinkedIn",
       cvLabel: "CV / Resume",
       copyEmail: "Kopiraj e-mail",
-      downloadCV: "Preuzmi CV (PDF)",
+      downloadCV: "Pogledaj CV (PDF)",
     },
     footer: {
       note: "Softverski inženjer",
@@ -111,7 +111,7 @@ window.PORTFOLIO_TRANSLATIONS = {
         "Full-stack development: Java, Spring Boot & React",
       ],
       projects: "View Projects",
-      downloadCV: "Download CV",
+      downloadCV: "View CV",
       availability: "Open to internship opportunities",
     },
     about: {
@@ -119,7 +119,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       title: "Software engineering in practice",
       description: "I am a Software Engineering student at the Polytechnic Faculty, University of Zenica, focused on developing modern software solutions and building complete end-to-end applications.",
       descriptionTwo: "My work focuses on full-stack application development using Java, Spring Boot, React, and relational databases. I place particular emphasis on code quality, development organization, and teamwork, applying agile methodologies such as Scrum.",
-      cv: "Download CV",
+      cv: "View CV",
       education: "Education",
       degree: "Software Engineering",
       university: "Faculty of Polytechnic, University of Zenica",
@@ -153,7 +153,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       linkedinLabel: "LinkedIn",
       cvLabel: "CV / Resume",
       copyEmail: "Copy email",
-      downloadCV: "Download CV (PDF)",
+      downloadCV: "View CV (PDF)",
     },
     footer: {
       note: "Software Engineer",
