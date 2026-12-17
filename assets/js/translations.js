@@ -30,7 +30,7 @@ window.PORTFOLIO_TRANSLATIONS = {
         "Full-stack razvoj: Java, Spring Boot & React",
       ],
       projects: "Projekti",
-      downloadCV: "Pogledaj CV",
+      downloadCV: "Pregledaj CV",
       availability: "Otvoren za stručnu praksu",
     },
     about: {
@@ -38,7 +38,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       title: "Softversko inženjerstvo u praksi",
       description: "Student sam softverskog inženjerstva na Politehničkom fakultetu Univerziteta u Zenici, zainteresovan za razvoj modernih softverskih rješenja i izgradnju kompletnih aplikacija.",
       descriptionTwo: "U svom radu fokusiran sam na full-stack razvoj aplikacija koristeći Javu, Spring Boot, React i relacione baze podataka. Posebnu pažnju posvećujem kvalitetu koda, organizaciji razvoja i timskoj saradnji, uz primjenu agilnih metodologija poput Scruma.",
-      cv: "Pogledaj CV",
+      cv: "Pregledaj CV",
       education: "Obrazovanje",
       degree: "Softversko inženjerstvo",
       university: "Politehnički fakultet, Univerzitet u Zenici",
@@ -72,7 +72,7 @@ window.PORTFOLIO_TRANSLATIONS = {
       linkedinLabel: "LinkedIn",
       cvLabel: "CV / Resume",
       copyEmail: "Kopiraj e-mail",
-      downloadCV: "Pogledaj CV (PDF)",
+      downloadCV: "Pregledaj CV (PDF)",
     },
     footer: {
       note: "Softverski inženjer",
